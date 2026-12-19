@@ -1,6 +1,6 @@
 const path = require('path');
 const express = require('express');
-const { addonBuilder, getRouter } = require('stremio-addon-sdk');
+const { addonBuilder, getRouter, publishToCentral } = require('stremio-addon-sdk');
 const { series, films } = require('./data');
 
 const BASE_URL = process.env.BASE_URL || 'https://warmallettv.onrender.com';
@@ -50,7 +50,7 @@ const findItem = (rawId) => {
 
 const manifest = {
   id: 'org.warmallettv.addon',
-  version: '1.8.0',
+  version: '1.8.1',
   name: 'WarMalletTv',
   description: 'All Warhammer+ series, films and shorts in one place',
   logo: `${BASE_URL}/logo.png`,
@@ -520,4 +520,9 @@ const port = process.env.PORT || 7000;
 app.listen(port, () => {
   console.log(`WarMalletTv addon running on http://localhost:${port}/manifest.json`);
   console.log(`Landing page: http://localhost:${port}/`);
+
+  // Publish WarMalletTv to the Stremio Community Addons catalog
+  publishToCentral('https://warmallettv.onrender.com/manifest.json')
+    .then(() => console.log('Published to Stremio central catalog'))
+    .catch((err) => console.error('Central publish failed:', err.message));
 });
