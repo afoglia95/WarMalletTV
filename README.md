@@ -34,9 +34,7 @@
 
 Open Stremio → **Add-ons** → paste:
 
-### Option 2 — Manual Manifest URL
 
-Open Stremio → **Add-ons** → paste:
 
 ```text
 https://warmallettv.onrender.com/manifest.json
