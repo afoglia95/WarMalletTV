@@ -37,12 +37,5 @@ Open Stremio → **Add-ons** → paste:
 ```text
 https://warmallettv.onrender.com/manifest.json
 
-flowchart LR
-    S[Stremio App] -->|1. Catalog & Meta| W[WarMalletTv Addon]
-    W -->|Fetch Metadata| CM[Cinemeta / MetaHub]
-    S -->|2. Stream Request| W
-    W -->|Query Stream API| T[Stream Provider API]
-    W -->|Query Subtitle API| OS[OpenSubtitles v3]
-    W -->|External Links| YT[YouTube]
-    T --> S
-    OS --> S
+<img width="2906" height="1263" alt="flowchart" src="https://github.com/user-attachments/assets/e1c70fb3-61fa-4c0e-8a1d-1a5efeac37ad" />
+
