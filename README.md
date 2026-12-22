@@ -2,9 +2,11 @@
 
 **WarMalletTv** is a Stremio addon that organizes animated sci-fi/fantasy series, films, and shorts into a single curated catalog.
 
-[![Install in Stremio](https://img.shields.io/badge/Stremio-Install%20Addon-d2b278?style=for-the-badge&logo=stremio&logoColor=141414)](stremio://warmallettv.onrender.com/manifest.json)
-[![Open Landing Page](https://img.shields.io/badge/Web-Landing%20Page-141414?style=for-the-badge&logo=googlechrome&logoColor=d2b278)](https://warmallettv.onrender.com/)
-[![Manifest](https://img.shields.io/badge/Manifest-JSON-8f7648?style=for-the-badge)](https://warmallettv.onrender.com/manifest.json)
+[![Install in Stremio](https://img.shields.io/badge/Install%20in%20Stremio-d2b278?style=for-the-badge&logo=stremio&logoColor=141414)](https://warmallettv.onrender.com/)
+
+[![Open in Stremio Web](https://img.shields.io/badge/Open%20Stremio%20Web-141414?style=for-the-badge&logo=googlechrome&logoColor=d2b278)](https://web.stremio.com/#/addons?addon=https%3A%2F%2Fwarmallettv.onrender.com%2Fmanifest.json)
+
+[![Manifest JSON](https://img.shields.io/badge/Manifest%20JSON-8f7648?style=for-the-badge&logo=json&logoColor=ffffff)](https://warmallettv.onrender.com/manifest.json)
 
 ---
 
